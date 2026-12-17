@@ -2,7 +2,8 @@
   "reshade_dirs": [
     "D:\\DeadByDaylight\\DeadByDaylight\\Binaries\\EGS",
     "C:\\Program Files\\Epic Games\\DeadByDaylight\\DeadByDaylight\\Binaries\\EGS",
-    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Dead by Daylight\\DeadByDaylight\\Binaries\\Win64"
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Dead by Daylight\\DeadByDaylight\\Binaries\\Win64",
+    "B:\\Program Files (x86)\\Steam\\steamapps\\common\\Dead by Daylight\\DeadByDaylight\\Binaries\\Win64"
   ],
   "processes": ["DeadByDaylight-EGS-Shipping.exe", "DeadByDaylight-Win64-Shipping.exe"],
   "monitor": 1,
